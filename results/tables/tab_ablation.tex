@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Ablation study on federation 0 (mean $\pm$ std over $n$ runs from the listed number of independently trained controllers). Every row differs from the full method in exactly one component. ``Sel./round'' is the mean number of clients that actually trained per round (maximum $K{=}5$).}
+\label{tab:ablation}
+\begin{tabular}{lccccccc}
+\toprule
+Variant & Test acc. & Cost & Probes & Wasted & Sel./round & Ctrl. & $n$ \\
+\midrule
+\textbf{Adaptive (ours)} & 0.829 $\pm$ 0.023 & 325.8 $\pm$ 29.3 & 39.7 $\pm$ 12.3 & 13.1 $\pm$ 6.4 & 5.00 $\pm$ 0.00 & 3 & 15 \\
+Without action masking & 0.844 $\pm$ 0.014 & 290.2 $\pm$ 15.4 & 33.4 $\pm$ 14.0 & 12.9 $\pm$ 1.9 & 4.49 $\pm$ 0.20 & 2 & 10 \\
+SKIP/PROBE only & 0.847 $\pm$ 0.007 & 302.2 $\pm$ 13.2 & 162.3 $\pm$ 7.4 & 12.3 $\pm$ 7.4 & 5.00 $\pm$ 0.00 & 2 & 10 \\
+HIST/PROBE only & 0.854 $\pm$ 0.013 & 371.4 $\pm$ 9.2 & 83.4 $\pm$ 21.0 & 36.3 $\pm$ 14.7 & 5.00 $\pm$ 0.00 & 2 & 10 \\
+No age feature & 0.855 $\pm$ 0.013 & 335.1 $\pm$ 17.5 & 85.7 $\pm$ 35.9 & 37.8 $\pm$ 15.9 & 5.00 $\pm$ 0.00 & 2 & 10 \\
+No cost features & 0.849 $\pm$ 0.012 & 342.7 $\pm$ 25.8 & 40.2 $\pm$ 16.7 & 12.8 $\pm$ 4.2 & 5.00 $\pm$ 0.00 & 2 & 10 \\
+Per-agent cost-difference reward & 0.836 $\pm$ 0.019 & 380.2 $\pm$ 21.4 & 95.5 $\pm$ 11.1 & 33.6 $\pm$ 3.4 & 5.00 $\pm$ 0.00 & 2 & 10 \\
+\bottomrule
+\end{tabular}
+\end{table}

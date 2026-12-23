@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Main results on federation 0: mean $\pm$ std over $n$ evaluation runs (evaluation seeds 100--104; learned controllers: independently trained controllers $\times$ evaluation seeds). Cost is simulated. Cost-to-target is averaged over runs that reached 95\% of Always-probe's mean best validation accuracy (0.828); $(k/n)$ is how many runs reached it.}
+\label{tab:main0}
+\begin{tabular}{lcccccrc}
+\toprule
+Strategy & Val.\ acc. & Test acc. & Cost & Probes & Wasted & Cost-to-target $(k/n)$ & $n$ \\
+\midrule
+Random & 0.846 $\pm$ 0.022 & 0.841 $\pm$ 0.027 & 346.8 $\pm$ 6.3 & 0.0 $\pm$ 0.0 & 0.0 $\pm$ 0.0 & 170.6 (5/5) & 5 \\
+Fixed-interval ($m{=}3$) & 0.863 $\pm$ 0.016 & 0.858 $\pm$ 0.018 & 469.2 $\pm$ 0.6 & 200.0 $\pm$ 0.0 & 150.0 $\pm$ 0.0 & 184.1 (5/5) & 5 \\
+Fixed-interval ($m{=}10$) & 0.864 $\pm$ 0.011 & 0.861 $\pm$ 0.010 & 379.0 $\pm$ 1.4 & 60.0 $\pm$ 0.0 & 45.0 $\pm$ 0.0 & 170.5 (5/5) & 5 \\
+Always-probe (FedMarl-style) & 0.868 $\pm$ 0.004 & 0.863 $\pm$ 0.006 & 737.2 $\pm$ 0.6 & 600.0 $\pm$ 0.0 & 450.0 $\pm$ 0.0 & 265.2 (5/5) & 5 \\
+UCB-CS (simplified) & 0.846 $\pm$ 0.016 & 0.845 $\pm$ 0.016 & 342.3 $\pm$ 0.9 & 0.0 $\pm$ 0.0 & 0.0 $\pm$ 0.0 & 166.2 (5/5) & 5 \\
+Oort (simplified) & 0.857 $\pm$ 0.021 & 0.853 $\pm$ 0.019 & 342.1 $\pm$ 1.0 & 0.0 $\pm$ 0.0 & 0.0 $\pm$ 0.0 & 135.6 (5/5) & 5 \\
+\textbf{Adaptive (ours)} & 0.836 $\pm$ 0.022 & 0.829 $\pm$ 0.023 & 325.8 $\pm$ 29.3 & 39.7 $\pm$ 12.3 & 13.1 $\pm$ 6.4 & 215.8 (15/15) & 15 \\
+\bottomrule
+\end{tabular}
+\end{table*}

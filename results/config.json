@@ -1,0 +1,67 @@
+{
+  "config": {
+    "num_clients": 20,
+    "clients_per_round": 5,
+    "local_epochs": 2,
+    "batch_size": 64,
+    "learning_rate": 0.05,
+    "dirichlet_alpha": 0.5,
+    "min_client_samples": 100,
+    "rounds_per_episode": 30,
+    "validation_size": 5000,
+    "data_fraction": 1.0,
+    "min_compute_speed": 0.5,
+    "max_compute_speed": 2.0,
+    "min_comm_cost": 0.2,
+    "max_comm_cost": 1.0,
+    "rl_train_episodes": 100,
+    "rl_gamma": 0.9,
+    "rl_learning_rate": 0.001,
+    "rl_batch_size": 32,
+    "rl_buffer_size": 2000,
+    "rl_target_sync_every": 50,
+    "rl_epsilon_start": 1.0,
+    "rl_epsilon_end": 0.05,
+    "rl_epsilon_decay_fraction": 0.8,
+    "accuracy_reward_scale": 10.0,
+    "cost_penalty_weight": 0.2,
+    "original_cost_penalty_weight": 0.5,
+    "lambda_c_sweep": [
+      0.05,
+      0.1,
+      0.5
+    ],
+    "ucb_discount": 0.9,
+    "ucb_exploration_scale": 0.5,
+    "fixed_intervals": [
+      3,
+      10
+    ],
+    "oort_alpha": 2.0,
+    "oort_pref_quantile": 0.8,
+    "oort_eps_start": 0.9,
+    "oort_eps_end": 0.2,
+    "oort_eps_decay": 0.98,
+    "federation_seed": 0,
+    "federation_seeds": [
+      0,
+      1
+    ],
+    "eval_seeds": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "train_seed_base": 1000,
+    "n_controllers_main": 3,
+    "n_controllers_ablation": 2,
+    "target_fraction": 0.95,
+    "bootstrap_resamples": 10000
+  },
+  "profile": "full",
+  "targets": {
+    "0": 0.8283239999999998
+  }
+}

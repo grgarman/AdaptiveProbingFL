@@ -1,0 +1,18 @@
+[fig_curves_fed0]
+Federation 0. Left/middle: validation accuracy versus round and versus cumulative simulated cost; lines are means and shaded bands $\pm1$ std over evaluation runs (Always-probe (FedMarl-style): n=5; UCB-CS (simplified): n=5; Oort (simplified): n=5; Random: n=5; Adaptive (ours): n=15). Dotted line: cost-to-target threshold. Right: final test accuracy versus total cost (mean $\pm$ std).
+
+[fig_training]
+Controller training dynamics on federation 0 (epsilon-greedy policy; mean $\pm$ std over independently trained controllers, Adaptive (ours): 3). Returns use each variant's own reward weights, so they are not comparable across variants. Dotted line: epsilon reaches its floor.
+
+[fig_actions]
+Mean number of clients per action in each round (federation 0), averaged over evaluation runs: Adaptive (ours): n=15.
+
+[fig_actions_ablation]
+Mean number of clients per action in each round (federation 0), averaged over evaluation runs: Without action masking: n=10; SKIP/PROBE only: n=10; HIST/PROBE only: n=10; No age feature: n=10; No cost features: n=10; Per-agent cost-difference reward: n=10.
+
+[fig_pareto_lambda]
+Accuracy--cost trade-off on federation 0. Blue circles: adaptive controller with action masking for each $\lambda_c$; red cross: initial reward without masking; gray squares: baselines. Bars are $\pm1$ std over evaluation runs (Adaptive (ours): n=15; Adaptive (lambda_c=0.05): n=10; Adaptive (lambda_c=0.1): n=10; Adaptive (lambda_c=0.5): n=5).
+
+[fig_probe_vs_age]
+Action shares of the greedy controllers on federation 0 as a function of information age (left) and client compute cost (right), pooled over all clients, rounds and evaluation runs (Adaptive (ours): n=15); $n$ under each bar is the number of client decisions.
+

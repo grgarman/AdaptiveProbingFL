@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering
+\small
+\caption{Reward-weight sweep on federation 0. $\rho=\lambda_a c_{\mathrm{ref}}/\lambda_c$ (per 0.01 accuracy) is the number of simulated cost units that one accuracy point is worth under the reward ($\lambda_a{=}10$, $c_{\mathrm{ref}}{=}17.6$).}
+\label{tab:sweep}
+\begin{tabular}{rcccccccc}
+\toprule
+$\lambda_c$ & $\rho$ & Masking & Val.\ acc. & Test acc. & Cost & Probes & Sel./round & $n$ \\
+\midrule
+0.05 & 35.2 & mask & 0.856 $\pm$ 0.023 & 0.849 $\pm$ 0.023 & 406.0 $\pm$ 10.8 & 121.7 $\pm$ 33.7 & 5.00 $\pm$ 0.00 & 10 \\
+0.1 & 17.6 & mask & 0.861 $\pm$ 0.014 & 0.856 $\pm$ 0.012 & 380.9 $\pm$ 18.9 & 75.4 $\pm$ 46.0 & 5.00 $\pm$ 0.00 & 10 \\
+0.2 & 8.8 & mask & 0.836 $\pm$ 0.022 & 0.829 $\pm$ 0.023 & 325.8 $\pm$ 29.3 & 39.7 $\pm$ 12.3 & 5.00 $\pm$ 0.00 & 15 \\
+0.5 & 3.5 & mask & 0.809 $\pm$ 0.010 & 0.802 $\pm$ 0.012 & 256.0 $\pm$ 0.5 & 63.4 $\pm$ 0.9 & 5.00 $\pm$ 0.00 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table*}

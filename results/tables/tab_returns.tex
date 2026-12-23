@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Episode return $G=\lambda_a(\mathrm{acc}_T-\mathrm{acc}_0)-\lambda_c C_{\mathrm{tot}}/c_{\mathrm{ref}}$ of every strategy re-scored under the initial ($\lambda_c{=}0.5$) and calibrated ($\lambda_c{=}0.2$) reward, federation 0. A policy that trains nothing scores 0.}
+\label{tab:returns}
+\begin{tabular}{lcc}
+\toprule
+Strategy & $G$ ($\lambda_c{=}0.5$) & $G$ ($\lambda_c{=}0.2$) \\
+\midrule
+SKIP-all (reference) & 0 & 0 \\
+Random & -2.30 $\pm$ 0.38 & 3.61 $\pm$ 0.44 \\
+Fixed-interval ($m{=}3$) & -5.61 $\pm$ 0.26 & 2.38 $\pm$ 0.26 \\
+Fixed-interval ($m{=}10$) & -3.05 $\pm$ 0.46 & 3.41 $\pm$ 0.46 \\
+Always-probe (FedMarl-style) & -13.17 $\pm$ 0.37 & -0.61 $\pm$ 0.38 \\
+UCB-CS (simplified) & -2.18 $\pm$ 0.43 & 3.66 $\pm$ 0.43 \\
+Oort (simplified) & -2.07 $\pm$ 0.56 & 3.76 $\pm$ 0.56 \\
+\textbf{Adaptive (ours)} & -1.81 $\pm$ 0.97 & 3.74 $\pm$ 0.60 \\
+\bottomrule
+\end{tabular}
+\end{table}

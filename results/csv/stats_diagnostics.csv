@@ -1,0 +1,14 @@
+strategy,candidates,selected,frac_rounds_below_K,all_skip_rounds,first_active_round,probes_per_round
+Always-probe (FedMarl-style),20.0,5.0,0.0,0.0,1.0,20.0
+UCB-CS (simplified),5.0,5.0,0.0,0.0,1.0,0.0
+Oort (simplified),5.0,5.0,0.0,0.0,1.0,0.0
+Adaptive (ours),6.093333333333334,5.0,0.0,0.0,1.0,1.3244444444444445
+Without action masking,5.35,4.49,0.3933333333333333,0.0,1.0,1.1133333333333333
+SKIP/PROBE only,5.409999999999999,5.0,0.0,0.0,1.0,5.409999999999999
+HIST/PROBE only,20.0,5.0,0.0,0.0,1.0,2.7800000000000002
+No age feature,10.23,5.0,0.0,0.0,1.0,2.8566666666666665
+No cost features,5.616666666666667,5.0,0.0,0.0,1.0,1.3399999999999999
+Per-agent cost-difference reward,7.036666666666666,5.0,0.0,0.0,1.0,3.1833333333333336
+Adaptive (lambda_c=0.05),10.883333333333335,5.0,0.0,0.0,1.0,4.056666666666667
+Adaptive (lambda_c=0.1),7.546666666666667,5.0,0.0,0.0,1.0,2.5133333333333336
+Adaptive (lambda_c=0.5),5.16,5.0,0.0,0.0,1.0,2.1133333333333333
